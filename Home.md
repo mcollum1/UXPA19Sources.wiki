@@ -14,6 +14,7 @@ Welcome to the UXPA19Sources wiki!
 * https://www.qualtrics.com/events/x4-px-breakthrough-sessions/uncovering-user-truth/
 * https://sloanreview.mit.edu/case-study/lessons-from-becoming-a-data-driven-organization/
 * https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/fusing-data-and-design-to-supercharge-innovation-in-products-and-processes
+* https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36299.pdf
 * https://measuringu.com/book/benchmarking-the-user-experience/
 * https://www.amazon.com/Measuring-User-Experience-Interactive-Technologies/dp/0124157815
 * https://www.amazon.com/Quantifying-User-Experience-Practical-Statistics-ebook/dp/B01IIXZVU4
