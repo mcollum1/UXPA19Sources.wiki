@@ -7,6 +7,7 @@ Welcome to the UXPA19Sources wiki!
 * https://www.mckinsey.com/business-functions/mckinsey-design/our-insights/the-business-value-of-design
 * https://www.invisionapp.com/design-better/design-maturity-model/
 * https://www.youtube.com/watch?v=z9I9hMHIouo&t=111s
+* https://articles.uie.com/the-need-to-think-and-talk-like-an-executive/
 
 
 **Design & Data Resources**
